@@ -1,0 +1,84 @@
+{
+  "_source_id": 11,
+  "sources": {
+    "Top 10 Award-Winning Website Designs Analysis (2024-2025)": {
+      "https://www.cssdesignawards.com/blog/2024-website-of-the-year-winners/414/": {
+        "id": 1,
+        "publisher": "CSS Design Awards",
+        "url": "https://www.cssdesignawards.com/blog/2024-website-of-the-year-winners/414/",
+        "title": "2024 Website of the Year Winners",
+        "info": "Comprehensive list of CSS Design Awards 2024 winners including top 10 websites with scores. Overall winner: Buttermax (9.06), Best UI: Cartier Watches & Wonders 2024, Best UX: ATMOS Lamp by AYOCIN, Best Innovation: Active Theory V6"
+      },
+      "https://www.awwwards.com/annual-awards-2024/": {
+        "id": 2,
+        "publisher": "Awwwards",
+        "url": "https://www.awwwards.com/annual-awards-2024/",
+        "title": "Annual Awards 2024",
+        "info": "Awwwards Annual Awards 2024 winners including Site of the Year (Igloo Inc), Agency of the Year (Locomotive), and Studio of the Year (Immersive Garden)"
+      },
+      "https://www.cssdesignawards.com/woty2024/sites/buttermax": {
+        "id": 3,
+        "publisher": "CSS Design Awards",
+        "url": "https://www.cssdesignawards.com/woty2024/sites/buttermax",
+        "title": "Buttermax - Website of the Year 2024 Nominee",
+        "info": "Detailed analysis of Buttermax website's WebGL implementation, colorful design elements, and high judge scores (9.06/10) from 30 judges across UI, UX, and Innovation criteria"
+      },
+      "https://www.awwwards.com/sites/atmos-r-lamp-by-ayocin": {
+        "id": 4,
+        "publisher": "Awwwards",
+        "url": "https://www.awwwards.com/sites/atmos-r-lamp-by-ayocin",
+        "title": "ATMOS Lamp by AYOCIN - Site of the Day",
+        "info": "ATMOS Lamp website analysis - won Awwwards SOTD with 7.58/10 score, features Contentful CMS, microinteractions, custom preloader, and 8.40/10 in animations/transitions category"
+      },
+      "https://immersive-g.com/projects/cartier-watches-and-wonders-24/": {
+        "id": 5,
+        "publisher": "Immersive Garden",
+        "url": "https://immersive-g.com/projects/cartier-watches-and-wonders-24/",
+        "title": "Cartier Watches & Wonders 2024 Project",
+        "info": "Cartier Watches & Wonders 2024 project details - features 6 unique 3D scenes, scroll-based interactions, clickable hotspots, real-time animations, won multiple awards (Awwwards, FWA, CSSDA)"
+      },
+      "https://www.awwwards.com/sites/igloo-inc": {
+        "id": 6,
+        "publisher": "Awwwards",
+        "url": "https://www.awwwards.com/sites/igloo-inc",
+        "title": "Igloo Inc - Site of the Day",
+        "info": "Igloo Inc website analysis - won Awwwards SOTD July 23, 2024 with 7.92/10 score. Features WebGL, animations (9.60/10), infinite scroll, 3D elements, and crypto community focus"
+      },
+      "https://www.awwwards.com/sites/longines-spirit-flyback": {
+        "id": 7,
+        "publisher": "Awwwards",
+        "url": "https://www.awwwards.com/sites/longines-spirit-flyback",
+        "title": "Longines Spirit Flyback - Site of the Day",
+        "info": "Longines Spirit Flyback website by Immersive Garden - won Awwwards SOTD with 7.65/10 score, features WebGL canvas for 3D, aviator Richard Byrd storytelling, flyback interaction demonstration"
+      },
+      "https://www.cssdesignawards.com/woty2024/sites/contra-project-cost-calculator": {
+        "id": 8,
+        "publisher": "CSS Design Awards",
+        "url": "https://www.cssdesignawards.com/woty2024/sites/contra-project-cost-calculator",
+        "title": "Contra Project Cost Calculator - WOTY 2024",
+        "info": "Contra Project Cost Calculator by Unseen Studio - CSS Design Awards WOTY 2024 nominee with 9.00 score, simplifies project hiring with budget optimization, WebGL implementation"
+      },
+      "https://www.cssdesignawards.com/woty2024/sites/slosh-seltzer": {
+        "id": 9,
+        "publisher": "CSS Design Awards",
+        "url": "https://www.cssdesignawards.com/woty2024/sites/slosh-seltzer",
+        "title": "Slosh Seltzer - WOTY 2024",
+        "info": "Slosh Seltzer by Buttermax - CSS Design Awards WOTY 2024 nominee with 8.99 score, maximalist colorful design with liquid aesthetics, WebGL implementation, food/drink category"
+      },
+      "https://www.cssdesignawards.com/woty2024/sites/organimo": {
+        "id": 10,
+        "publisher": "CSS Design Awards",
+        "url": "https://www.cssdesignawards.com/woty2024/sites/organimo",
+        "title": "Organimo - WOTY 2024",
+        "info": "Organimo by Unseen Studio - CSS Design Awards WOTY 2024 nominee with 8.93 score, surreal wellness world eCommerce site with advanced scroll interactions and WebGL implementation"
+      },
+      "https://www.cssdesignawards.com/woty2024/sites/noomo-labs": {
+        "id": 11,
+        "publisher": "CSS Design Awards",
+        "url": "https://www.cssdesignawards.com/woty2024/sites/noomo-labs",
+        "title": "Noomo Labs - WOTY 2024",
+        "info": "Noomo Labs by Noomo Agency - CSS Design Awards WOTY 2024 nominee with 8.99 score, cutting-edge 3D immersive experiences, AR activations, interactive web experiences, scroll-based interactions"
+      }
+    }
+  }
+}

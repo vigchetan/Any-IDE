@@ -1,0 +1,273 @@
+/* Glassmorphism 3D Design System Global Styles */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap');
+
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #F0F2F5;
+  color: #1D1D1F;
+  overflow-x: hidden;
+}
+
+body.dark {
+  background: #0a0a0a;
+  color: #E5E5E5;
+}
+
+#root {
+  margin: 0 auto;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Enhanced Glassmorphism utilities */
+.glass-surface {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08), 0 4px 16px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dark .glass-surface {
+  background: rgba(30, 30, 30, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5), 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* Enhanced glass surfaces for dark mode */
+.glass-surface-dark {
+  background: rgba(20, 20, 20, 0.8);
+  backdrop-filter: blur(25px) saturate(180%);
+  -webkit-backdrop-filter: blur(25px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.6), 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.glass-surface-subtle-dark {
+  background: rgba(40, 40, 40, 0.4);
+  backdrop-filter: blur(15px) saturate(160%);
+  -webkit-backdrop-filter: blur(15px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* 3D Transform utilities */
+.transform-3d {
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 122, 255, 0.5);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 122, 255, 0.8);
+}
+
+/* Selection styles */
+::selection {
+  background: rgba(0, 122, 255, 0.2);
+  color: #1D1D1F;
+}
+
+.dark ::selection {
+  background: rgba(139, 92, 246, 0.2);
+  color: #E5E5E5;
+}
+
+/* Enhanced theme transitions */
+.transitioning *,
+.transitioning *::before,
+.transitioning *::after {
+  transition-duration: 0.3s !important;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* Smooth theme color transitions */
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Enhanced reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  
+  .transitioning *,
+  .transitioning *::before,
+  .transitioning *::after {
+    transition-duration: 0.01ms !important;
+  }
+  
+  .glass-surface {
+    backdrop-filter: none;
+    background: rgba(255, 255, 255, 0.9);
+  }
+  
+  .dark .glass-surface {
+    background: rgba(20, 20, 20, 0.9);
+  }
+  
+  .glass-surface-dark {
+    backdrop-filter: none;
+    background: rgba(20, 20, 20, 0.9);
+  }
+}
+
+/* Focus styles for accessibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #007AFF;
+  outline-offset: 2px;
+}
+
+/* Smooth animations */
+.smooth-transition {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Enhanced 3D hover effects for dark mode */
+.hover-3d {
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.hover-3d:hover {
+  transform: perspective(1000px) rotateY(8deg) rotateX(4deg) translateZ(20px);
+}
+
+.dark .hover-3d:hover {
+  transform: perspective(1000px) rotateY(10deg) rotateX(5deg) translateZ(25px);
+}
+
+/* Dark mode specific 3D effects */
+.dark .hover-3d {
+  filter: brightness(1.1);
+}
+
+.dark .hover-3d:hover {
+  filter: brightness(1.2) contrast(1.1);
+}
+
+/* Enhanced glass glow effects for dark mode */
+.glass-glow {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08),
+              0 4px 16px rgba(0, 0, 0, 0.05),
+              0 0 20px rgba(0, 122, 255, 0.3);
+}
+
+.dark .glass-glow {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5),
+              0 4px 16px rgba(0, 0, 0, 0.3),
+              0 0 24px rgba(0, 122, 255, 0.4),
+              0 0 40px rgba(139, 92, 246, 0.2);
+}
+
+.glass-glow-purple {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08),
+              0 4px 16px rgba(0, 0, 0, 0.05),
+              0 0 20px rgba(139, 92, 246, 0.3);
+}
+
+.dark .glass-glow-purple {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5),
+              0 4px 16px rgba(0, 0, 0, 0.3),
+              0 0 24px rgba(139, 92, 246, 0.5),
+              0 0 40px rgba(139, 92, 246, 0.3);
+}
+
+/* Floating elements for dark mode */
+.floating-dark {
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7),
+              0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Loading states */
+.loading-shimmer {
+  background: linear-gradient(90deg, 
+    rgba(255, 255, 255, 0.1) 25%, 
+    rgba(255, 255, 255, 0.3) 50%, 
+    rgba(255, 255, 255, 0.1) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Enhanced theme transition animations */
+@keyframes theme-transition {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.theme-transitioning {
+  animation: theme-transition 0.3s ease-in-out;
+}
+
+/* Dark mode optimized particle effects */
+.dark .particle-glow {
+  filter: drop-shadow(0 0 8px rgba(0, 122, 255, 0.6)) 
+          drop-shadow(0 0 16px rgba(139, 92, 246, 0.4));
+}
+
+/* Enhanced focus styles for dark mode */
+.dark button:focus-visible,
+.dark a:focus-visible,
+.dark input:focus-visible,
+.dark textarea:focus-visible {
+  outline: 2px solid #007AFF;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(0, 122, 255, 0.2);
+}
